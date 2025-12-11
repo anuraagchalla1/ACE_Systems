@@ -9,7 +9,8 @@
      <parameter name = "url" value = "https://www.acesystems.com"></parameter>
   <test thread-count="5" name="Test">
     <classes>
-     <class name="TestCases.TC_004_mp114"/>
+     <class name="TestCases.TC_005_AddToCart"/>
+     <!--   <class name="TestCases.TC_004_mp114"/>-->
     <!--   <class name="TestCases.TC_002_login"/> -->
      <!--  <class name="TestCases.TC_001_moveToSignIn"/>-->
     </classes>
